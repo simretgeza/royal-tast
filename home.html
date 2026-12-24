@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Royal Taste</title>
+        <link rel="stylesheet" href="home.css">
+        <link rel="icon" type="image/svg+xml" href="royal-taste-favicon.svg">
+    </head>
+    <body id="top">
+        <header class="site-header"><a class="logo" href="home.html" aria-label="Royal Taste home">
+           <p class="logo-kicker">The</p>
+            <h3>Royal Taste </h3>
+            <p class="logo-tagline">Kitchen &amp; Bar</p></a>
+            <nav class="nav" aria-label="Main navigation">
+                <a href="home.html" aria-current="page">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="menu.html">MENU</a>
+                <a href="">PRIVATE DINING</a>
+                <a href="gallery.html">GALLERY</a>
+                <a href="contacts.html">CONTACT</a>
+                <a href="#reservation" id="res">RESERVATION <span aria-hidden="true">&rarr;</span></a>
+            </nav>
+        </header>
+        
+        <section class="section">
+            <p style="font-size: 12px;">MODERN ETHIOPIN CUISINE</p>
+            <H1 class="good">Good Food.</H1>
+            <h1 class="good">Great Times</h1>
+            <h2 style="font-style: italic; font-weight: 50; margin-top: 5px;">made for sharing</h2>
+            <p class="intro-copy">
+                wellcome to The Royal Test, a modern ethiopian restorant.
+                seasonal ingrediants, expertly crafted dishes and warm hosipitality.
+                ome to us and make a fun!!
+            </p>
+            <div class="hero-actions">
+                <a class="hero-button hero-button-primary" href="#reservation">
+                    Book a Table <span aria-hidden="true">&rarr;</span>
+                </a>
+                <a class="hero-button hero-button-secondary" href="menu.html">
+                    View Our Menu <span aria-hidden="true">&nearr;</span>
+                </a>
+            </div>
+            <div class="see">
+               <article class="feature-card">
+                   <div class="feature-icon-wrap">
+                       <svg class="feature-icon" viewBox="0 0 24 24" role="img" aria-label="Leaf">
+                           <path d="M20.5 3.5C12 4 5.5 7.5 5.5 14.5c0 3.2 2.3 5.5 5.5 5.5 7 0 10.5-6.5 9.5-16.5Z"/>
+                           <path d="M4 21c3-6 7.5-9.5 12.5-12"/>
+                       </svg>
+                   </div>
+                   <div>
+                       <span>01</span>
+                       <h3>Seasonal Ingredients</h3>
+                   </div>
+               </article>
+               <article class="feature-card">
+                   <div class="feature-icon-wrap">
+                       <svg class="feature-icon" viewBox="0 0 24 24" role="img" aria-label="Wine glass">
+                           <path d="M7 3h10l-1 7a4 4 0 0 1-8 0L7 3Z"/>
+                           <path d="M12 14v5M8.5 21h7"/>
+                           <path d="M8 9h8"/>
+                       </svg>
+                   </div>
+                   <div>
+                       <span>02</span>
+                       <h3>Curated Wines</h3>
+                   </div>
+               </article>
+               <article class="feature-card">
+                   <div class="feature-icon-wrap">
+                       <svg class="feature-icon" viewBox="0 0 24 24" role="img" aria-label="People">
+                           <path d="M17.5 20a7.5 7.5 0 0 0-15 0"/>
+                           <circle cx="10" cy="7.5" r="4"/>
+                           <path d="M21.5 19.5a6 6 0 0 0-7-5"/>
+                           <path d="M16 3.5a4 4 0 0 1 0 7.5"/>
+                       </svg>
+                   </div>
+                   <div>
+                       <span>03</span>
+                       <h3>Warm Hospitality</h3>
+                   </div>
+               </article>
+            </div>
+        </section>
+        <section class="intro2">
+            <div class="intro2-copy">
+                <h3>Your seat is waiting</h3>
+                <h2>Let’s make a night of it.</h2>
+                <p>Bring your favorite people. We’ll take care of the food, the candles, and that first welcoming hello.</p>
+                <p>Walk-ins welcome<br>
+                Daily, 11:00 AM – 10:00 PM<br>
+                For groups of 7 or more, please call us.</p>
+            </div>
+            <aside id="reservation" aria-labelledby="reservation-title">
+                <h3 id="reservation-title">Reserve a Table</h3>
+                <p class="reservation-intro">Share a few details and we’ll help plan your visit.</p>
+                <form class="form">
+                    <div class="field">
+                        <label for="name">Your name</label>
+                        <input id="name" type="text" placeholder="e.g. Selam">
+                    </div>
+                    <div class="field">
+                        <label for="time">Time</label>
+                        <input id="time" type="time">
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" placeholder="name@example.com">
+                    </div>
+                    <div class="field">
+                        <label for="date">Date</label>
+                        <input id="date" type="date">
+                    </div>
+                    <div class="field full">
+                        <label for="guests">Guests</label>
+                        <input id="guests" type="number" min="1" placeholder="Number of guests">
+                    </div>
+                    <button class="submit-button" type="submit">Request a reservation ↗</button>
+                </form>
+            </aside>
+        </section>
+        <footer>
+            <div class="footer-item">
+                <span class="footer-icon" aria-hidden="true">&#128205;</span>
+                <p>50 King Street<br>Addis Ababa</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-icon" aria-hidden="true">&#128336;</span>
+                <p>Mon–Thu: 12pm–10pm<br>Fri–Sun: 12pm–11pm</p>
+            </div>
+            <div class="footer-item">
+                <span class="footer-icon" aria-hidden="true">&phone;</span>
+                <p><a href="tel:+2510000">+2510000</a></p>
+            </div>
+            <p id="copy">&copy; 2026 Royal Taste.All rights reserved .</p>
+            <a class="back-to-top" href="#top">Back to top &UpArrow;</a>
+        </footer>
+    </body>
+</html>
